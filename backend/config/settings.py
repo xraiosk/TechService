@@ -1,3 +1,4 @@
+
 """
 Django settings for config project.
 
@@ -35,11 +36,14 @@ if DEBUG:
 
 codespace = os.getenv("CODESPACE_NAME")
 forwarding_domain = os.getenv("GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN")
+
 if codespace and forwarding_domain:
     for port in (8000, 5173):
         host = f"{codespace}-{port}.{forwarding_domain}"
         ALLOWED_HOSTS.append(host)
         CSRF_TRUSTED_ORIGINS.append(f"https://{host}")
+
+    CSRF_TRUSTED_ORIGINS.append("https://localhost:5173")
     CSRF_COOKIE_SECURE = True
     SESSION_COOKIE_SECURE = True
 
