@@ -1,0 +1,90 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Django: запуск",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "backend/manage.py",
+        "runserver",
+        "0.0.0.0:8000"
+      ],
+      "windows": {
+        "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+        "args": [
+          "backend/manage.py",
+          "runserver",
+          "127.0.0.1:8000"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Django: проверка",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "backend/manage.py",
+        "check"
+      ],
+      "windows": {
+        "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+        "args": [
+          "backend/manage.py",
+          "check"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Vite: запуск",
+      "type": "process",
+      "command": "npm",
+      "args": [
+        "--prefix",
+        "frontend",
+        "run",
+        "dev"
+      ],
+      "windows": {
+        "command": "powershell.exe",
+        "args": [
+          "-NoProfile",
+          "-Command",
+          "if (Get-Command npm.cmd -ErrorAction SilentlyContinue) { npm.cmd --prefix frontend run dev } else { node tools/npm/package/bin/npm-cli.js --prefix frontend run dev }; exit $LASTEXITCODE"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Vite: сборка",
+      "type": "process",
+      "command": "npm",
+      "args": [
+        "--prefix",
+        "frontend",
+        "run",
+        "build"
+      ],
+      "windows": {
+        "command": "powershell.exe",
+        "args": [
+          "-NoProfile",
+          "-Command",
+          "if (Get-Command npm.cmd -ErrorAction SilentlyContinue) { npm.cmd --prefix frontend run build } else { node tools/npm/package/bin/npm-cli.js --prefix frontend run build }; exit $LASTEXITCODE"
+        ]
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "TechService: запуск",
+      "dependsOn": [
+        "Django: запуск",
+        "Vite: запуск"
+      ],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
+    }
+  ]
+}
