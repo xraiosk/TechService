@@ -102,3 +102,8 @@ class RecordPermission(BasePermission):
         if role == Role.MECHANIC:
             return obj.performed_by_id == request.user.pk
         return role == Role.ADMINISTRATOR
+
+
+class AdministratorPermission(BasePermission):
+    def has_permission(self, request, view):
+        return get_role(request.user) == Role.ADMINISTRATOR

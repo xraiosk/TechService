@@ -9,6 +9,7 @@ from .models import (
     ACTIVE_REQUEST_STATUSES,
     Equipment,
     EquipmentCategory,
+    EquipmentStatus,
     MaintenanceRecord,
     MaintenanceRequest,
     MaintenanceType,
@@ -16,6 +17,31 @@ from .models import (
 
 
 from .permissions import Role, get_role
+from .services import manual_status_blocked
+
+
+class EquipmentAdminForm(forms.ModelForm):
+    manual_status = forms.ChoiceField(
+        label="Установить состояние",
+        choices=(("", "Сохранить текущее"), (EquipmentStatus.OPERATIONAL, "Исправна"),
+                 (EquipmentStatus.NEEDS_SERVICE, "Требует обслуживания")),
+        required=False,
+    )
+
+    class Meta:
+        model = Equipment
+        exclude = ("status",)
+
+    def clean_manual_status(self):
+        value = self.cleaned_data["manual_status"]
+        if value and (not self.instance.pk or manual_status_blocked(self.instance, value)):
+            raise ValidationError("Ручная смена состояния возможна только у техники без активной заявки.")
+        return value
+
+    def save(self, commit=True):
+        if self.cleaned_data.get("manual_status"):
+            self.instance.status = self.cleaned_data["manual_status"]
+        return super().save(commit=commit)
 
 
 class CatalogAdmin(admin.ModelAdmin):
@@ -47,6 +73,7 @@ class EquipmentCategoryAdmin(CatalogAdmin):
 
 @admin.register(Equipment)
 class EquipmentAdmin(CatalogAdmin):
+    form = EquipmentAdminForm
     list_display = ("inventory_number", "name", "category", "model", "year", "status")
     list_filter = ("category", "status")
     search_fields = ("inventory_number", "name", "model", "manufacturer")

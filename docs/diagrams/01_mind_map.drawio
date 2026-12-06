@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="01_mind_map" name="01  Ментальная карта TechService">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1110" pageHeight="710" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="01  Ментальная карта TechService" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;fontSize=24;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="24" y="16" width="1062" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="TechService&#10;Учёт и обслуживание&#10;сельхозтехники" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;rounded=1;fontSize=21;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="411" y="301" width="288" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Пользователи и роли" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="39" y="115" width="300" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Сотрудник · механик&#10;Администратор · технический&#10;суперпользователь Django" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="39" y="154" width="300" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0;exitY=0.25;entryX=1;entryY=0.5;" parent="1" source="3" target="4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="4" target="5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Основные функции" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="39" y="297" width="300" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Каталог и поиск · заявки&#10;Назначение · история · сводка" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="39" y="336" width="300" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" parent="1" source="3" target="8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="8" target="9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Сущности и данные" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="39" y="479" width="300" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Категория · техника · вид ТО&#10;Заявка · запись работ · пользователь" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="39" y="518" width="300" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0;exitY=0.75;entryX=1;entryY=0.5;" parent="1" source="3" target="12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="12" target="13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Бизнес-процессы" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="771" y="115" width="300" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Регистрация · решение&#10;Назначение · выполнение&#10;Завершение либо отказ" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="771" y="154" width="300" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" parent="1" source="3" target="16" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="16" target="17" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Источники и внешние системы" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="771" y="297" width="300" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="Сведения вводят сотрудники&#10;Справочники ведёт администратор&#10;Внешние интеграции отсутствуют" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="771" y="336" width="300" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="3" target="20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="20" target="21" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="Ограничения и риски" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="771" y="479" width="300" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="Одна активная заявка на машину&#10;Сессии и CSRF · сохранение истории&#10;Недоступность исполнителя" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="771" y="518" width="300" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=1;exitY=0.75;entryX=0;entryY=0.5;" parent="1" source="3" target="24" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=14;fontColor=#111111;strokeColor=#333333;strokeWidth=1.4;endArrow=block;endFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="24" target="25" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
