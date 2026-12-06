@@ -4,17 +4,17 @@
 
 | Диаграмма | Файлы | Документ |
 | --- | --- | --- |
-| Ментальная карта | [Draw.io](diagrams/01_mind_map.drawio) · [SVG](diagrams/01_mind_map.svg) · [PNG](diagrams/01_mind_map.png) | [Пояснение](mind-map.md) |
-| IDEF0 A−0 | [Draw.io](diagrams/02_idef0_a-0.drawio) · [SVG](diagrams/02_idef0_a-0.svg) · [PNG](diagrams/02_idef0_a-0.png) | [Пояснение](idef0.md) |
-| IDEF0 A0 | [Draw.io](diagrams/03_idef0_a0.drawio) · [SVG](diagrams/03_idef0_a0.svg) · [PNG](diagrams/03_idef0_a0.png) | [Пояснение](idef0.md) |
-| IDEF0 A3 | [Draw.io](diagrams/04_idef0_a3.drawio) · [SVG](diagrams/04_idef0_a3.svg) · [PNG](diagrams/04_idef0_a3.png) | [Пояснение](idef0.md) |
-| Контекстная DFD | [Draw.io](diagrams/05_dfd_context.drawio) · [SVG](diagrams/05_dfd_context.svg) · [PNG](diagrams/05_dfd_context.png) | [Пояснение](dfd.md) |
-| DFD уровня 1 | [Draw.io](diagrams/06_dfd_level_1.drawio) · [SVG](diagrams/06_dfd_level_1.svg) · [PNG](diagrams/06_dfd_level_1.png) | [Пояснение](dfd.md) |
-| DFD уровня 2 | [Draw.io](diagrams/07_dfd_level_2.drawio) · [SVG](diagrams/07_dfd_level_2.svg) · [PNG](diagrams/07_dfd_level_2.png) | [Пояснение](dfd.md) |
-| BPMN процесса обслуживания | [Draw.io](diagrams/08_bpmn.drawio) · [SVG](diagrams/08_bpmn.svg) · [PNG](diagrams/08_bpmn.png) | [Пояснение](bpmn.md) |
-| ER-модель | [Draw.io](diagrams/09_er_diagram.drawio) · [SVG](diagrams/09_er_diagram.svg) · [PNG](diagrams/09_er_diagram.png) | [Пояснение](data-model.md) |
+| Ментальная карта | [Draw.io](diagrams/drawio/01_mind_map.drawio) · [PNG](diagrams/01_mind_map.drawio.png) | [Пояснение](mind-map.md) |
+| IDEF0 A−0 | [Draw.io](diagrams/drawio/02_idef0_a-0.drawio) · [PNG](diagrams/02_idef0_a-0.drawio.png) | [Пояснение](idef0.md) |
+| IDEF0 A0 | [Draw.io](diagrams/drawio/03_idef0_a0.drawio) · [PNG](diagrams/03_idef0_a0.drawio.png) | [Пояснение](idef0.md) |
+| IDEF0 A3 | [Draw.io](diagrams/drawio/04_idef0_a3.drawio) · [PNG](diagrams/04_idef0_a3.drawio.png) | [Пояснение](idef0.md) |
+| Контекстная DFD | [Draw.io](diagrams/drawio/05_dfd_context.drawio) · [PNG](diagrams/05_dfd_context.drawio.png) | [Пояснение](dfd.md) |
+| DFD уровня 1 | [Draw.io](diagrams/drawio/06_dfd_level_1.drawio) · [PNG](diagrams/06_dfd_level_1.drawio.png) | [Пояснение](dfd.md) |
+| DFD уровня 2 | [Draw.io](diagrams/drawio/07_dfd_level_2.drawio) · [PNG](diagrams/07_dfd_level_2.drawio.png) | [Пояснение](dfd.md) |
+| BPMN процесса обслуживания | [Draw.io](diagrams/drawio/08_bpmn.drawio) · [PNG](diagrams/08_bpmn.drawio.png) | [Пояснение](bpmn.md) |
+| ER-модель | [Draw.io](diagrams/drawio/09_er_diagram.drawio) · [PNG](diagrams/09_er_diagram.drawio.png) | [Пояснение](data-model.md) |
 
-PNG предназначены для печати. Редактируемые исходники сохранены отдельно.
+Изображения .drawio.png находятся в [diagrams/](diagrams/), редактируемые исходники — в [diagrams/drawio/](diagrams/drawio/).
 
 ## Итоговые скриншоты
 

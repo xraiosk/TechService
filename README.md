@@ -1,8 +1,16 @@
 # TechService
 
-Учебный проект по дисциплине «Методы и средства проектирования информационных систем и технологий». Тема — «Проектирование и разработка информационной системы учёта и технического обслуживания техники».
+## Паспорт проекта
 
-Цель проекта — автоматизировать учёт сельскохозяйственной техники, регистрацию заявок на обслуживание, назначение механиков и ведение истории работ. На первом этапе подготовлено окружение разработки с Django REST Framework, SQLite, React, Vite и Bootstrap. Технический маршрут `/api/health/` проверяет связь через Vite. [Предварительная концепция](docs/project-description.md).
+| Поле | Значение |
+| --- | --- |
+| Название | TechService |
+| Тема | Проектирование и разработка информационной системы учёта и технического обслуживания техники |
+| Дисциплина | Методы и средства проектирования информационных систем и технологий |
+| Разработчик | Фомин Александр |
+| Учебная группа | ДЭ 23-24 |
+| Дата | 06.12.2026 |
+| Репозиторий | Ссылка появится после создания репозитория GitHub |
 
 ## Назначение и цель
 
@@ -164,6 +172,7 @@ npm --prefix frontend run dev
 ### Документы
 
 - [Итоговое тестирование](docs/testing.md)
+- [Подготовка публикации и история Git](docs/publication-review.md)
 - [Материалы курсовой и каталог скриншотов](docs/coursework-materials.md)
 - [Предметная область, требования и сценарии](docs/project-description.md)
 - [Ментальная карта](docs/mind-map.md)
@@ -176,7 +185,21 @@ npm --prefix frontend run dev
 - [Отчёт по этапам 5–7](docs/backend-review.md)
 - [Отчёт и скриншоты этапа 8](docs/frontend-review.md)
 
-Диаграммы находятся в `docs/diagrams/`. Каталог `coursework/` предназначен для пояснительной записки и материалов курсовой работы.
+### Согласованные диаграммы
+
+Исходники находятся в [docs/diagrams/drawio/](docs/diagrams/drawio/), изображения .drawio.png — в [docs/diagrams/](docs/diagrams/).
+
+- **Ментальная карта** — [Draw.io](docs/diagrams/drawio/01_mind_map.drawio) · [PNG](docs/diagrams/01_mind_map.drawio.png)
+- **IDEF0 A−0** — [Draw.io](docs/diagrams/drawio/02_idef0_a-0.drawio) · [PNG](docs/diagrams/02_idef0_a-0.drawio.png)
+- **IDEF0 A0** — [Draw.io](docs/diagrams/drawio/03_idef0_a0.drawio) · [PNG](docs/diagrams/03_idef0_a0.drawio.png)
+- **IDEF0 A3** — [Draw.io](docs/diagrams/drawio/04_idef0_a3.drawio) · [PNG](docs/diagrams/04_idef0_a3.drawio.png)
+- **Контекстная DFD** — [Draw.io](docs/diagrams/drawio/05_dfd_context.drawio) · [PNG](docs/diagrams/05_dfd_context.drawio.png)
+- **DFD уровня 1** — [Draw.io](docs/diagrams/drawio/06_dfd_level_1.drawio) · [PNG](docs/diagrams/06_dfd_level_1.drawio.png)
+- **DFD уровня 2** — [Draw.io](docs/diagrams/drawio/07_dfd_level_2.drawio) · [PNG](docs/diagrams/07_dfd_level_2.drawio.png)
+- **BPMN процесса обслуживания** — [Draw.io](docs/diagrams/drawio/08_bpmn.drawio) · [PNG](docs/diagrams/08_bpmn.drawio.png)
+- **ER-модель** — [Draw.io](docs/diagrams/drawio/09_er_diagram.drawio) · [PNG](docs/diagrams/09_er_diagram.drawio.png)
+
+Каталог `coursework/` предназначен для пояснительной записки и материалов курсовой работы.
 
 ## Использование ИИ
 
