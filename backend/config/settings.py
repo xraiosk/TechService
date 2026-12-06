@@ -30,6 +30,9 @@ DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
 CSRF_TRUSTED_ORIGINS = list(filter(None, os.getenv("CSRF_TRUSTED_ORIGINS", "").split(",")))
 
+if DEBUG:
+    CSRF_TRUSTED_ORIGINS.extend(["http://localhost:5173", "http://127.0.0.1:5173"])
+
 codespace = os.getenv("CODESPACE_NAME")
 forwarding_domain = os.getenv("GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN")
 if codespace and forwarding_domain:
@@ -39,6 +42,8 @@ if codespace and forwarding_domain:
         CSRF_TRUSTED_ORIGINS.append(f"https://{host}")
     CSRF_COOKIE_SECURE = True
     SESSION_COOKIE_SECURE = True
+
+CSRF_FAILURE_VIEW = "maintenance.auth_views.auth_csrf_failure"
 
 # Application definition
 

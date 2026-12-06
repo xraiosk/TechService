@@ -21,3 +21,4 @@ Desktop.ini
 !.vscode/extensions.json
 !.vscode/settings.json
 !.vscode/tasks.json
+/techservice-stage-*.zip
