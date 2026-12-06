@@ -96,8 +96,12 @@ h2 { margin: 0 0 .85rem; font-size: 1.14rem; font-weight: 720; }
 .result-table tbody tr:last-child td { border-bottom: 0; }
 .result-table td:first-child { min-width: 72px; }
 .row-link { display: inline-block; min-width: 8rem; font-weight: 665; text-decoration: none; }
+.row-link { overflow-wrap: anywhere; max-width: 22rem; }
 .row-link:hover { text-decoration: underline; }
 .id-link { font-weight: 650; white-space: nowrap; text-decoration: none; }
+.table-hint { color: var(--muted); font-size: .79rem; margin: 0 0 .45rem; }
+.table-responsive:focus-visible { outline: 2px solid #6e9bc9; outline-offset: 2px; }
+.select-caption { display: none; }
 .record-description { min-width: 13rem; }
 .table-name { font-weight: 640; }
 .pagination-bar {
@@ -152,6 +156,14 @@ h2 { margin: 0 0 .85rem; font-size: 1.14rem; font-weight: 720; }
   .page-actions { justify-content: flex-start; }
   .filter-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
   .filter-fields .field:has(input[type='search']) { grid-column: 1 / -1; }
+  .field-select { display: grid; min-width: 0; }
+  .field-select > * { grid-area: 1 / 1; min-width: 0; }
+  .field-select .form-select { height: 100%; color: transparent; padding-right: 1.8rem; }
+  .field-select .form-select option { color: var(--ink); }
+  .select-caption {
+    display: block; align-self: center; padding: .42rem 1.8rem .42rem .65rem;
+    pointer-events: none; overflow-wrap: anywhere; line-height: 1.3; font-size: .9rem;
+  }
   .metric-grid { gap: .4rem; }
   .metric { padding: .65rem .45rem; }
   .metric-label { font-size: .74rem; }

@@ -67,4 +67,4 @@ node tools/npm/package/bin/npm-cli.js --prefix frontend run dev
 
 Созданы страницы и общие модули в frontend/src, отчёт и четыре скриншота. Обновлены frontend/src/main.jsx, README.md, docs/project-description.md, docs/traceability.md и .gitignore. Создан проверочный ZIP techservice-frontend-review.zip. Индекс первого этапа сохранён. Локальных коммитов нет, автор Git по-прежнему не настроен. Публикация выполняется вручную.
 
-Полная сверка курсовой документации и окончательный комплект скриншотов относятся к последующим этапам.
+Итоговая сверка документации и скриншоты этапов 9–10 находятся в [материалах курсовой](coursework-materials.md).

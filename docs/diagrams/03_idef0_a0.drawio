@@ -11,16 +11,16 @@
         <mxCell id="3" value="" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;dashed=1;fillColor=none;strokeColor=#777777;" parent="1" vertex="1">
           <mxGeometry x="187" y="120" width="891" height="548" as="geometry" />
         </mxCell>
-        <mxCell id="4" value="Управлять&#10;доступом&#10;&#10;A4" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+        <mxCell id="4" value="Управлять&#10;доступом&#10;&#10;A1" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
           <mxGeometry x="225" y="180" width="160" height="92" as="geometry" />
         </mxCell>
-        <mxCell id="5" value="Вести каталог&#10;техники&#10;&#10;A1" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+        <mxCell id="5" value="Вести каталог&#10;техники&#10;&#10;A2" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
           <mxGeometry x="418" y="288" width="170" height="94" as="geometry" />
         </mxCell>
-        <mxCell id="6" value="Обрабатывать&#10;заявки&#10;&#10;A2" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+        <mxCell id="6" value="Обрабатывать&#10;заявки&#10;&#10;A3" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
           <mxGeometry x="644" y="405" width="171" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="7" value="Формировать&#10;историю и сводку&#10;&#10;A3" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
+        <mxCell id="7" value="Формировать&#10;историю и сводку&#10;&#10;A4" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;fontStyle=1;" parent="1" vertex="1">
           <mxGeometry x="873" y="541" width="177" height="99" as="geometry" />
         </mxCell>
         <mxCell id="8" value="I4  Учётные данные" style="fontFamily=Arial;fontSize=16;fontColor=#111111;strokeColor=#333333;fillColor=#FFFFFF;strokeWidth=1.5;html=0;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=right;" parent="1" vertex="1">

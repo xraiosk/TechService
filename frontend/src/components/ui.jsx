@@ -1,4 +1,4 @@
-import { cloneElement, useEffect, useId, useRef } from 'react'
+import { cloneElement, useEffect, useId, useRef, useState } from 'react'
 import { fieldLabels } from '../labels'
 import { useAction } from '../state'
 
@@ -40,15 +40,32 @@ export function Load({ result, children }) {
 }
 
 export function Table({ columns, rows, empty = 'Записей нет.', label }) {
+  const tableRegion = useRef(null)
+  const hintId = useId()
+  const [overflow, setOverflow] = useState(false)
+  useEffect(() => {
+    const node = tableRegion.current
+    if (!node) return
+    const measure = () => setOverflow(node.scrollWidth > node.clientWidth)
+    const observer = new ResizeObserver(measure)
+    observer.observe(node)
+    observer.observe(node.firstElementChild)
+    measure()
+    return () => observer.disconnect()
+  }, [rows.length])
   if (!rows.length) return <div className="surface quiet">{empty}</div>
-  return <div className="table-responsive surface" tabIndex={0} role="region" aria-label={label || 'Таблица данных'}>
+  return <>
+    {overflow && <p className="table-hint" id={hintId}>Прокрутите таблицу вправо, чтобы увидеть остальные столбцы.</p>}
+    <div ref={tableRegion} className="table-responsive surface" tabIndex={overflow ? 0 : undefined}
+      role="region" aria-label={label || 'Таблица данных'} aria-describedby={overflow ? hintId : undefined}>
     <table className="table table-hover align-middle result-table mb-0">
       <thead><tr>{columns.map(column => <th key={column.name} scope="col">{column.name}</th>)}</tr></thead>
       <tbody>{rows.map(row => <tr key={row.id}>{columns.map(column =>
         <td key={column.name} className={column.className}>{column.render(row)}</td>
       )}</tr>)}</tbody>
     </table>
-  </div>
+    </div>
+  </>
 }
 
 export function Pager({ list, data }) {
@@ -72,11 +89,26 @@ export function Field({ label, children }) {
   return <div className="field"><label htmlFor={id}>{label}</label>{cloneElement(children, { id })}</div>
 }
 
-export function Select({ choices = [], placeholder, ...props }) {
-  return <select className="form-select" {...props}>
-    {placeholder !== undefined && <option value="">{placeholder}</option>}
-    {choices.map(({ id, name }) => <option key={id} value={id}>{name}</option>)}
-  </select>
+export function Select({ choices = [], placeholder, defaultValue = '', onChange, ...props }) {
+  const ref = useRef(null)
+  const [selection, setSelection] = useState(String(defaultValue))
+  useEffect(() => {
+    const form = ref.current?.form
+    const reset = () => setSelection(String(defaultValue))
+    form?.addEventListener('reset', reset)
+    return () => form?.removeEventListener('reset', reset)
+  }, [defaultValue])
+  const label = choices.find(item => String(item.id) === selection)?.name || placeholder
+  return <div className="field-select">
+    <select ref={ref} className="form-select" defaultValue={defaultValue} {...props} onChange={event => {
+      setSelection(event.currentTarget.value)
+      onChange?.(event)
+    }}>
+      {placeholder !== undefined && <option value="">{placeholder}</option>}
+      {choices.map(({ id, name }) => <option key={id} value={id}>{name}</option>)}
+    </select>
+    <span className="select-caption" aria-hidden="true">{label}</span>
+  </div>
 }
 
 export function Input(props) {
